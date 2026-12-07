@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barbicachos da Grasiele</title><meta name="robots" content="noindex"><meta name="theme-color" content="#221416">
+<meta name="description" content="Modelos exclusivos e cores variadas, a pronta entrega e por encomenda. Todos os modelos num lugar só, sem precisar pedir foto no privado.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--e:#221416;--c:#a8324a;--l:#f8eef0;--fd:'Cormorant Garamond',Georgia,serif;--ink:#1b1714;--mu:#6f6760;--line:rgba(0,0,0,.09);--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font:16px/1.6 'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--l);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.w{max-width:1160px;margin:0 auto;padding:0 22px}
+.serif{font-family:var(--fd);font-weight:600;letter-spacing:-.015em}
+.aviso{background:#0b0b0c;color:#bdbdbd;font-size:12.5px;text-align:center;padding:7px 16px}.aviso b{color:#fff;font-weight:600}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--e) 88%,transparent);backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+nav .w{display:flex;align-items:center;gap:20px;height:66px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:600;margin-right:auto}
+.mono{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font:600 15px var(--fd);background:var(--c);color:#fff}
+nav .lk{font-size:14px;color:rgba(255,255,255,.72)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;padding:15px 24px;border-radius:999px;background:var(--c);color:#fff;box-shadow:0 14px 30px -14px var(--c);transition:transform .3s var(--ease)}
+.btn:hover{transform:translateY(-2px)}.btn svg,.quero svg{width:19px;height:19px}
+nav .btn{padding:10px 18px;font-size:14px}
+.hero{background:var(--e);color:#fff;padding:84px 0 96px;overflow:hidden;position:relative}
+.hero:before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;background:var(--c);filter:blur(110px);opacity:.35;top:-200px;right:-160px}
+.hero .w{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:24px}
+.tag:before{content:"";width:28px;height:1px;background:var(--c)}
+h1{font-size:clamp(38px,6vw,70px);line-height:1.04}
+h1 em{font-style:italic;color:color-mix(in srgb,var(--c) 55%,#fff)}
+.sub{font-size:clamp(17px,2vw,19px);color:rgba(255,255,255,.74);max-width:44ch;margin:22px 0 34px}
+.ghost{display:inline-flex;padding:15px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.25);font-weight:500;margin-left:10px}
+.mos{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:440px}
+.mos img{width:100%;height:100%;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);animation:sobe 1s var(--ease) both}
+.mos .m0{grid-row:span 2}.mos .m1{animation-delay:.12s}.mos .m2{animation-delay:.24s}
+@keyframes sobe{from{opacity:0;transform:translateY(26px)}}
+.faixa{background:var(--c);color:#fff}
+.faixa ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;padding:16px 0;font-weight:500}
+.faixa li:before{content:"✓ ";opacity:.8}
+section{padding:96px 0}
+.cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px;margin-bottom:42px}
+.cab h2{font-size:clamp(32px,4.4vw,50px);line-height:1.05}.cab p{color:var(--mu);max-width:42ch}
+.eye{display:block;font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:12px}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.prod{background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.prod:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(0,0,0,.3)}
+.img{aspect-ratio:4/5;overflow:hidden;background:#eee}.img img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.prod:hover .img img{transform:scale(1.05)}
+.info{padding:22px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.info h3{font:600 22px/1.2 var(--fd)}.info p{color:var(--mu);font-size:14.5px;flex:1}
+.pr{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:6px 0 10px}.pr b{font:700 24px var(--fd);color:var(--e)}
+.pr s{color:var(--mu);font-size:14px}.pr small{color:var(--c);font-weight:600;font-size:13px}
+.quero{display:flex;justify-content:center;align-items:center;gap:8px;padding:13px;border-radius:14px;background:var(--l);color:var(--e);font-weight:600;transition:background .3s}
+.quero:hover{background:var(--c);color:#fff}
+.claro{background:#fff}
+.passos{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.passos li{padding:30px;border-radius:22px;background:var(--l);border:1px solid var(--line)}
+.passos b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--e);color:#fff;font:600 18px var(--fd);margin-bottom:16px}
+.passos p{font-size:17px}
+.final{background:var(--e);color:#fff;text-align:center;border-radius:30px;padding:72px 24px;position:relative;overflow:hidden}
+.final h2{font-size:clamp(34px,5vw,56px)}.final p{color:rgba(255,255,255,.7);margin:12px auto 30px;max-width:40ch}
+footer{padding:34px 0 96px;color:var(--mu);font-size:14px}footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.flut{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45)}.flut svg{width:28px;height:28px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease) var(--d,0ms),transform .8s var(--ease) var(--d,0ms)}.rv.on{opacity:1;transform:none}
+@media(max-width:900px){.hero .w{grid-template-columns:1fr}.mos{height:340px}.grade{grid-template-columns:1fr 1fr}.passos{grid-template-columns:1fr}}
+@media(max-width:560px){.grade{grid-template-columns:1fr}nav .lk{display:none}.ghost{display:none}section{padding:72px 0}.hero{padding:56px 0 70px}.mos{height:300px}}
+</style></head><body>
+<div class="aviso">Prévia feita pela <b>Genesis Innovation</b> para Barbicachos da Grasiele, com as fotos e os preços que vocês já postam. A gente ajusta tudo com vocês.</div>
+<nav><div class="w"><a class="logo" href="#"><span class="mono">BG</span>Barbicachos da Grasiele</a><a class="lk" href="#pecas">Peças</a><a class="lk" href="#como">Como comprar</a><a class="btn" href="https://wa.me/554991197880?text=Oi%2C%20vim%20pelo%20site%20e%20queria%20ver%20as%20pe%C3%A7as%20dispon%C3%ADveis"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></svg> WhatsApp</a></div></nav>
+<header class="hero"><div class="w">
+<div><span class="tag">Feito à mão · Rio Grande do Sul</span>
+<h1 class="serif">Barbicachos de seda e lã, <em>feitos à mão</em>.</h1><p class="sub">Modelos exclusivos e cores variadas, a pronta entrega e por encomenda. Todos os modelos num lugar só, sem precisar pedir foto no privado.</p>
+<a class="btn" href="#pecas">Ver as peças</a><a class="ghost" href="https://wa.me/554991197880?text=Oi%2C%20vim%20pelo%20site%20e%20queria%20ver%20as%20pe%C3%A7as%20dispon%C3%ADveis">Falar no WhatsApp</a></div>
+<div class="mos"><img class="m0" src="fotos/1.jpg" alt=""><img class="m1" src="fotos/2.jpg" alt=""><img class="m2" src="fotos/3.jpg" alt=""></div>
+</div></header>
+<div class="faixa"><ul><li>De R$ 60 a R$ 80</li><li>Pronta entrega e encomenda</li><li>Envio ou entrega em rodeio</li></ul></div>
+<main>
+<section id="pecas"><div class="w">
+<div class="cab rv"><div><span class="eye">Modelos</span><h2 class="serif">Escolhe o seu modelo.</h2></div><p>Toca em "Quero este" e a conversa já abre no WhatsApp com o nome da peça.</p></div>
+<div class="grade"><article class="prod rv" style="--d:0ms"><div class="img"><img src="fotos/1.jpg" alt="Barbicachos de seda" loading="lazy"></div><div class="info"><h3>Barbicachos de seda</h3><p>Cores variadas, pronta entrega e por encomenda.</p><div class="pr"><b>R$ 60 a R$ 80</b></div><a class="quero" href="https://wa.me/554991197880?text=Oi%2C%20vi%20no%20site%20e%20quero%3A%20Barbicachos%20de%20seda"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></svg> Quero este</a></div></article><article class="prod rv" style="--d:80ms"><div class="img"><img src="fotos/2.jpg" alt="Barbicachos de seda e lã" loading="lazy"></div><div class="info"><h3>Barbicachos de seda e lã</h3><p>Modelos exclusivos, feitos sob encomenda.</p><div class="pr"><b>R$ 60 a R$ 80</b></div><a class="quero" href="https://wa.me/554991197880?text=Oi%2C%20vi%20no%20site%20e%20quero%3A%20Barbicachos%20de%20seda%20e%20l%C3%A3"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></svg> Quero este</a></div></article><article class="prod rv" style="--d:160ms"><div class="img"><img src="fotos/3.jpg" alt="Coleção completa" loading="lazy"></div><div class="info"><h3>Coleção completa</h3><p>Escolhe a cor e o modelo e a gente faz o seu.</p><div class="pr"><b>sob consulta</b></div><a class="quero" href="https://wa.me/554991197880?text=Oi%2C%20vi%20no%20site%20e%20quero%3A%20Cole%C3%A7%C3%A3o%20completa"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></svg> Quero este</a></div></article></div></div></section>
+<section id="como" class="claro"><div class="w">
+<div class="cab rv"><div><span class="eye">Como comprar</span><h2 class="serif">Simples, tudo pelo WhatsApp.</h2></div><p>Sem cadastro e sem formulário.</p></div>
+<ol class="passos"><li class="rv" style="--d:0ms"><b>1</b><p>Escolhe o modelo e a cor aqui no site</p></li><li class="rv" style="--d:90ms"><b>2</b><p>Chama no WhatsApp e encomenda</p></li><li class="rv" style="--d:180ms"><b>3</b><p>Recebe a sua peça feita à mão</p></li></ol></div></section>
+<section><div class="w"><div class="final rv">
+<h2 class="serif">Gostou de alguma peça?</h2><p>Chama agora no WhatsApp e garante a sua.</p>
+<a class="btn" href="https://wa.me/554991197880?text=Oi%2C%20vim%20pelo%20site%20e%20queria%20ver%20as%20pe%C3%A7as%20dispon%C3%ADveis"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></svg> (54) 99119-7880</a></div></div></section>
+</main>
+<footer><div class="w"><span>© Barbicachos da Grasiele · Rio Grande do Sul</span><span>Prévia: Genesis Innovation</span></div></footer>
+<a class="flut" href="https://wa.me/554991197880?text=Oi%2C%20vim%20pelo%20site%20e%20queria%20ver%20as%20pe%C3%A7as%20dispon%C3%ADveis" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></svg></a>
+<script>(()=>{const els=document.querySelectorAll('.rv');if(!('IntersectionObserver'in window)){els.forEach(x=>x.classList.add('on'));return}
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.12});els.forEach(x=>io.observe(x))})()</script>
+</body></html>
